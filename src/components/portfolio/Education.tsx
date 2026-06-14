@@ -34,8 +34,7 @@ export function Education() {
       <div className="mx-auto max-w-7xl">
         <SectionLabel eyebrow="Education" title="Academic Foundations" />
         <div className="mt-16 relative">
-          {/* timeline line */}
-          <div className="absolute left-4 sm:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-blue-accent via-border to-transparent" />
+          <div className="absolute left-4 sm:left-1/2 top-6 bottom-6 w-px bg-blue-accent/60" />
 
           <div className="space-y-12">
             {items.map((it, i) => (
@@ -47,8 +46,7 @@ export function Education() {
                 transition={{ delay: i * 0.1 }}
                 className={`relative sm:grid sm:grid-cols-2 sm:gap-12 ${i % 2 === 0 ? "" : "sm:[&>*:first-child]:order-2"}`}
               >
-                {/* timeline node */}
-                <div className="absolute left-4 sm:left-1/2 -translate-x-1/2 top-6 h-4 w-4 rounded-full bg-blue-accent shadow-glow ring-4 ring-background" />
+                <div className="absolute left-4 sm:left-1/2 -translate-x-1/2 top-6 h-4 w-4 rounded-full bg-blue-accent shadow-glow" />
 
                 {/* timeline content */}
                 <div

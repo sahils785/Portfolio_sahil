@@ -38,7 +38,7 @@ export function Footer() {
             <Linkedin className="h-4 w-4" />
           </a>
           <a
-            href="https://github.com/sahilsingh-dev"
+            href="https://github.com/sahils785"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -47,7 +47,7 @@ export function Footer() {
             <Github className="h-4 w-4" />
           </a>
           <a
-            href="mailto:sahilkrsingh12@gmail.com"
+            href="mailto:sahilkrsingh12@gmail.com?subject=Portfolio%20inquiry"
             aria-label="Email"
             className="h-10 w-10 rounded-full glass flex items-center justify-center hover:text-blue-accent hover:border-blue-accent/30 transition"
           >

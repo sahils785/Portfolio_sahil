@@ -1,8 +1,23 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Award, Users, Heart } from "lucide-react";
+import { Award, HeartHandshake, Megaphone } from "lucide-react";
 import { SectionLabel } from "./About";
+
+const leadership = [
+  {
+    icon: HeartHandshake,
+    title: "Community Volunteer",
+    org: "AIHFC",
+    text: "Supported community-focused volunteering work through education, outreach, and on-ground assistance for local impact initiatives.",
+  },
+  {
+    icon: Megaphone,
+    title: "Marketing Team Lead",
+    org: "EDC Cell",
+    text: "Led event promotion and student outreach for entrepreneurship-focused initiatives, coordinating messaging, campaigns, and team execution.",
+  },
+];
 
 export function CertsLeadership() {
   return (
@@ -45,42 +60,36 @@ export function CertsLeadership() {
         </div>
 
         <div>
-          <SectionLabel eyebrow="Leadership & Volunteering" title="Beyond the classroom" />
+          <SectionLabel eyebrow="Leadership & Volunteering" title="Academic and community work" />
           <div className="mt-10 space-y-5">
-            <Card
-              icon={Users}
-              title="Marketing Lead · EDC Cell"
-              text="Driving outreach and team coordination at SRMIST Trichy's Entrepreneurship Development Cell — strengthening leadership and stakeholder communication."
-            />
-            <Card
-              icon={Heart}
-              title="Volunteer · AIHCF"
-              text="Supporting educational and community development initiatives with the All India Helping Care Foundation — creating tangible social impact."
-            />
+            {leadership.map((item, i) => (
+              <motion.div
+                key={item.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.08 }}
+                className="glass rounded-2xl p-6 hover:border-blue-accent/40 transition duration-300"
+              >
+                <div className="flex items-start gap-4">
+                  <div className="h-12 w-12 rounded-xl bg-blue-accent/10 border border-blue-accent/20 flex items-center justify-center shrink-0">
+                    <item.icon className="h-5 w-5 text-blue-accent" />
+                  </div>
+                  <div>
+                    <div className="text-xs uppercase tracking-widest font-semibold text-blue-accent">
+                      {item.org}
+                    </div>
+                    <h3 className="font-display text-xl mt-1">{item.title}</h3>
+                    <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
+                      {item.text}
+                    </p>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
           </div>
         </div>
       </div>
     </section>
-  );
-}
-
-function Card({ icon: Icon, title, text }: { icon: typeof Users; title: string; text: string }) {
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      className="glass rounded-2xl p-6 hover:border-blue-accent/40 transition duration-300"
-    >
-      <div className="flex items-start gap-4">
-        <div className="h-12 w-12 rounded-xl bg-blue-accent/10 border border-blue-accent/20 flex items-center justify-center">
-          <Icon className="h-5 w-5 text-blue-accent" />
-        </div>
-        <div>
-          <h3 className="font-display text-xl">{title}</h3>
-          <p className="text-sm text-muted-foreground mt-2 leading-relaxed">{text}</p>
-        </div>
-      </div>
-    </motion.div>
   );
 }

@@ -151,7 +151,7 @@ export function Hero() {
       <div className="mx-auto max-w-7xl px-6 mt-12 flex flex-wrap items-end justify-between gap-6">
         <div className="flex gap-4 text-muted-foreground">
           <a
-            href="https://github.com/sahilsingh-dev" // We can use a generic or empty/placeholder, let's keep it clean
+            href="https://github.com/sahils785"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -160,7 +160,7 @@ export function Hero() {
             <Github className="h-5 w-5" />
           </a>
           <a
-            href="https://www.linkedin.com/in/sahil-singh-a7a93a289" // Standard LinkedIn format
+            href="https://www.linkedin.com/in/sahil-singh-a7a93a289"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
@@ -170,12 +170,12 @@ export function Hero() {
           </a>
         </div>
         <a
-          href="mailto:sahilkrsingh12@gmail.com" // Placeholder or actual email
-          className="inline-flex items-center gap-3 glass rounded-full px-5 py-2.5 text-sm hover:shadow-glow transition"
+          href="mailto:sahilkrsingh12@gmail.com?subject=Portfolio%20inquiry"
+          className="group inline-flex items-center gap-3 rounded-full gradient-blue px-6 py-3 text-sm font-semibold text-primary-foreground shadow-glow transition-all hover:-translate-y-0.5 hover:shadow-[0_0_42px_-5px_var(--blue-accent)]"
         >
-          <Mail className="h-4 w-4 text-blue-accent" />
+          <Mail className="h-4 w-4" />
           Let&apos;s Chat
-          <span className="h-2 w-2 rounded-full bg-green-500" />
+          <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
         </a>
       </div>
     </section>
